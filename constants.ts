@@ -35,7 +35,7 @@ export const SLIDES: Slide[] = [
     name: "Heritage Journey",
     location: "Hanoi - Experience",
     description: "Curated for the history connoisseur. A private historian tour of the Temple of Literature followed by a vintage Vespa street-food adventure and Royal Cuisine dining.",
-    image: "https://images.unsplash.com/photo-1599831764654-e0c606cb7473?q=80&w=2070&auto=format&fit=crop",
+    image: "https://plus.unsplash.com/premium_photo-1691960159290-6f4ace6e6c4c?q=80&w=2071&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
     action: { view: 'EXPERIENCES', payload: 'hanoi' }
   },
   {
@@ -142,9 +142,9 @@ export const ROOMS_DATA: Record<string, any[]> = {
       id: 'dn-2',
       name: "Tropical Deluxe Room",
       location: "Da Nang",
-      image: "https://images.unsplash.com/photo-1571896349842-6e53ce41be03?q=80&w=2070&auto=format&fit=crop",
+      image: "https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
       gallery: [
-         "https://images.unsplash.com/photo-1571896349842-6e53ce41be03?q=80&w=2070&auto=format&fit=crop",
+         "https://plus.unsplash.com/premium_photo-1675745329954-9639d3b74bbf?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
          "https://images.unsplash.com/photo-1445019980597-93fa8acb246c?q=80&w=2074&auto=format&fit=crop",
          "https://images.unsplash.com/photo-1613490493576-7fde63acd811?q=80&w=2071&auto=format&fit=crop"
       ],
@@ -164,7 +164,7 @@ export const ROOMS_DATA: Record<string, any[]> = {
       gallery: [
         "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?q=80&w=2070&auto=format&fit=crop",
         "https://images.unsplash.com/photo-1573843981267-be1999ff37cd?q=80&w=1974&auto=format&fit=crop",
-        "https://images.unsplash.com/photo-1540541338287-41700206dee6?q=80&w=2070&auto=format&fit=crop"
+        "https://images.unsplash.com/photo-1598605272254-16f0c0ecdfa5?q=80&w=2071&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
       ],
       price: "$1,500",
       size: "200m²",
@@ -183,8 +183,8 @@ export const ROOMS_DATA: Record<string, any[]> = {
       image: "https://images.unsplash.com/photo-1554995207-c18c203602cb?q=80&w=2070&auto=format&fit=crop",
       gallery: [
          "https://images.unsplash.com/photo-1554995207-c18c203602cb?q=80&w=2070&auto=format&fit=crop",
-         "https://images.unsplash.com/photo-1505691938895-1cd5874c1516?q=80&w=2070&auto=format&fit=crop",
-         "https://images.unsplash.com/photo-1534349762913-961f749a4dce?q=80&w=2070&auto=format&fit=crop"
+         "https://plus.unsplash.com/premium_photo-1661877303180-19a028c21048?q=80&w=1074&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+         "https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
       ],
       price: "$280",
       size: "42m²",
@@ -240,7 +240,7 @@ export const EXPERIENCES_DATA = [
     title: "Heritage & Culinary Journey",
     shortDesc: "A private historian tour of the Temple of Literature followed by a vintage Vespa street-food adventure.",
     longDesc: "Peel back the layers of Hanoi's thousand-year history. This immersive journey goes beyond the guidebooks, connecting you with the living soul of the capital. From the scholarly silence of the Temple of Literature to the chaotic symphony of street food alleys, and finally, the refined elegance of royal cuisine.",
-    image: "https://images.unsplash.com/photo-1599831764654-e0c606cb7473?q=80&w=2070&auto=format&fit=crop",
+    image: "https://plus.unsplash.com/premium_photo-1691960159290-6f4ace6e6c4c?q=80&w=2071&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
     gallery: [
         "https://images.unsplash.com/photo-1555921015-5532091f6026?q=80&w=2070&auto=format&fit=crop",
         "https://images.unsplash.com/photo-1504457047772-27faf1c00561?q=80&w=2147&auto=format&fit=crop",
@@ -299,7 +299,7 @@ export const EXPERIENCES_DATA = [
     image: "https://images.unsplash.com/photo-1565557623262-b51c2513a641?q=80&w=2271&auto=format&fit=crop",
     gallery: [
         "https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?q=80&w=2144&auto=format&fit=crop",
-        "https://images.unsplash.com/photo-1570125909232-eb2be79a1c74?q=80&w=2070&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1712488070063-696f22cce02c?q=80&w=880&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
         "https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?q=80&w=2070&auto=format&fit=crop"
     ],
     tags: ["Urban", "Nightlife", "Exclusive"],

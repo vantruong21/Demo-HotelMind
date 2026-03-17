@@ -6,13 +6,13 @@ const MILESTONES = [
     year: "1998",
     title: "The Genesis",
     description: "Dat Valoir opened its doors in the heart of Hanoi's Old Quarter. Started as a boutique villa with only 12 suites, it quickly became the whispered secret among European diplomats and artists.",
-    image: "https://images.unsplash.com/photo-1559136555-930d72f1d300?q=80&w=2070&auto=format&fit=crop"
+    image: "https://i.pinimg.com/1200x/c5/7c/28/c57c2837f702d1c7cbe59465eb0c4d34.jpg"
   },
   {
     year: "2010",
     title: "Coastal Expansion",
     description: "Embracing the pristine coast of Da Nang, we redefined resort luxury. The Ocean Villas introduced the concept of 'Invisible Service' to Central Vietnam, earning our first World Travel Award.",
-    image: "https://images.unsplash.com/photo-1540541338287-41700206dee6?q=80&w=2070&auto=format&fit=crop"
+    image: "https://i.pinimg.com/1200x/7c/4f/77/7c4f771f27264090e052c3b9966b48f1.jpg"
   },
   {
     year: "2024",
@@ -82,13 +82,13 @@ const About: React.FC = () => {
             {/* Image Composition */}
             <div className="relative animate-about opacity-0 translate-y-20 transition-all duration-1000 ease-out">
                 <div className="w-[80%] ml-auto aspect-[3/4] relative z-10 overflow-hidden">
-                    <img src="https://images.unsplash.com/photo-1595246140625-573b715e11d3?q=80&w=1887&auto=format&fit=crop" className="w-full h-full object-cover hover:scale-110 transition-transform duration-[2s]" alt="Lobby" />
+                    <img src="https://i.pinimg.com/1200x/3c/00/fc/3c00fc35fc800171485598714af87e13.jpg" className="w-full h-full object-cover hover:scale-110 transition-transform duration-[2s]" alt="Lobby" />
                 </div>
                 <div className="absolute top-12 left-0 w-[60%] aspect-[3/4] z-0 opacity-50 overflow-hidden grayscale">
-                     <img src="https://images.unsplash.com/photo-1572331165267-854da2b00ca1?q=80&w=1887&auto=format&fit=crop" className="w-full h-full object-cover" alt="Detail" />
+                     <img src="https://i.pinimg.com/736x/93/0e/a3/930ea36b1aa6b151f7443ee212139874.jpg" className="w-full h-full object-cover" alt="Detail" />
                 </div>
-                <div className="absolute -bottom-10 -right-10 w-40 h-40 border border-luxury-gold/30 rounded-full flex items-center justify-center bg-[#050505] z-20">
-                    <Quote size={32} className="text-luxury-gold" />
+                <div className="absolute -bottom-10 -right-10 w-40 h-40 border border-luxury-gold/30 rounded-full overflow-hidden bg-[#050505] z-20">
+                    <img src="gallery/avata.jpg" className="w-full h-full object-cover" alt="Founder Portrait" />
                 </div>
             </div>
 
